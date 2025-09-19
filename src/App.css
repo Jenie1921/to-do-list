@@ -1,0 +1,170 @@
+/* ===== General App Styles ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== Card Layout ===== */
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease;
+  text-align: center;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #4facfe;
+  font-weight: 700;
+}
+
+/* ===== Form Inputs ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 6px rgba(79, 172, 254, 0.4);
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  color: #fff;
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #43e97b, #38f9d7);
+  color: #fff;
+}
+
+.btn-danger {
+  background: linear-gradient(45deg, #ff6a6a, #ee0979);
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.btn-logout {
+  background: #444;
+  color: #fff;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* ===== Forgot Password Link ===== */
+.forgot-link {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #4facfe;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+
+.forgot-link:hover {
+  color: #007bff;
+}
+
+/* ===== Todo List ===== */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f6f9fc;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.todo-item:hover {
+  background: #eef4ff;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px 15px;
+  }
+
+  .todo-input {
+    flex-direction: column;
+  }
+
+  .btn-success {
+    width: 100%;
+  }
+}
